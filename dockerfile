@@ -1,5 +1,5 @@
 # Use PHP 8.2 with Alpine base image
-FROM php:8.2-fpm-alpine
+FROM php:8.2-fpm-alpine3.18
 
 # Set timezone to UTC
 RUN echo "UTC" > /etc/timezone
